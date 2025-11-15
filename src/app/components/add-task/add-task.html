@@ -1,0 +1,48 @@
+<form [formGroup]="taskForm" (ngSubmit)="addOrUpdateTask()">
+  <h1>{{ editingId ? 'Update Task' : 'Add Task' }}</h1>
+
+  <div>
+    <input type="text" formControlName="taskName" placeholder="Task Name">
+    <div class="error-message" *ngIf="f['taskName'].touched && f['taskName'].invalid">
+      <div *ngIf="f['taskName'].errors?.['required']">Task Name is required</div>
+    </div>
+  </div>
+
+  <div>
+    <textarea formControlName="description" placeholder="Description"></textarea>
+  </div>
+
+  <div>
+    <label for="dueDate">Due Date:</label>
+    <input type="date" id="dueDate" formControlName="dueDate">
+    <div class="error-message" *ngIf="f['dueDate'].touched && f['dueDate'].invalid">
+      <div *ngIf="f['dueDate'].errors?.['required']">Due Date is required</div>
+    </div>
+  </div>
+
+
+  <input type="hidden" formControlName="status" value="Pending">
+
+
+  <div>
+    <label for="priority">Priority:</label>
+    <select id="priority" formControlName="priority">
+      <option value="">Select Priority</option>
+      <option value="Low">Low</option>
+      <option value="Medium">Medium</option>
+      <option value="High">High</option>
+    </select>
+  </div>
+
+  <div>
+    <input type="text" formControlName="assignee" placeholder="Assigned By">
+    <div class="error-message" *ngIf="f['assignee'].touched && f['assignee'].invalid">
+      <div *ngIf="f['assignee'].errors?.['required']">Assignee is required</div>
+    </div>
+  </div>
+
+
+  <div>
+    <button type="submit">{{ editingId ? 'Update Task' : 'Add Task' }}</button>
+  </div>
+</form>

@@ -1,0 +1,60 @@
+<form id="leave-form" class="leave-form" [formGroup]="leaveForm" (ngSubmit)="addOrUpdateLeave()">
+  <h1>{{ editingId ? 'Update Leave' : 'Add Leave' }}</h1>
+
+  <div>
+    <input type="text" id="leaveTitle" formControlName="leaveTitle" placeholder="Leave Title">
+    <div class="error-message" *ngIf="f['leaveTitle'].touched && f['leaveTitle'].invalid">
+      <div *ngIf="f['leaveTitle'].errors?.['required']">Leave Title is required</div>
+    </div>
+  </div>
+
+  <div>
+    <select id="leaveType" formControlName="leaveType">
+      <option value="" disabled>Select Leave Type</option>
+      <option value="Sick">Sick</option>
+      <option value="Casual">Casual</option>
+      <option value="Paid">Paid</option>
+    </select>
+  </div>
+
+  <div>
+    <label for="startDate">Start Date:</label><br>
+    <input type="date" id="startDate" formControlName="startDate" (change)="calculateNumberOfDays()">
+    <div class="error-message" *ngIf="f['startDate'].touched && f['startDate'].invalid">
+      <div *ngIf="f['startDate'].errors?.['required']">Start Date is required</div>
+    </div>
+  </div>
+
+  <div>
+    <label for="endDate">End Date:</label><br>
+    <input type="date" id="endDate" formControlName="endDate" (change)="calculateNumberOfDays()">
+    <div class="error-message" *ngIf="f['endDate'].touched && f['endDate'].invalid">
+      <div *ngIf="f['endDate'].errors?.['required']">End Date is required</div>
+    </div>
+  </div>
+
+  <div>
+    <input type="number" id="numberOfDays" formControlName="numberOfDays" placeholder="Number of Days" readonly>
+  </div>
+
+  <div>
+    <textarea id="reason" formControlName="reason" placeholder="Reason"></textarea>
+    <div class="error-message" *ngIf="f['reason'].touched && f['reason'].invalid">
+      <div *ngIf="f['reason'].errors?.['required']">Reason is required</div>
+    </div>
+  </div>
+
+
+  <div>Applied Date: <br>
+    <input type="date" id="appliedDate" formControlName="appliedDate" placeholder="Applied Date">
+    <div class="error-message" *ngIf="f['appliedDate'].touched && f['appliedDate'].invalid">
+      <div *ngIf="f['appliedDate'].errors?.['required']">Applied Date is required</div>
+    </div>
+  </div>
+
+  <input type="hidden" formControlName="status" value="Pending">
+
+  <div>
+    <button type="submit">{{ editingId ? 'Update Leave' : 'Add Leave' }}</button>
+  </div>
+</form>

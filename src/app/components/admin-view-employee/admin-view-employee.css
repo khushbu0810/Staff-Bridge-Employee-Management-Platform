@@ -1,0 +1,239 @@
+/* Light Theme - Employee Cards Styling */
+
+body {
+  background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+  min-height: 100vh;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  padding: 40px 20px;
+}
+
+h5 {
+  text-align: center;
+  color: #2c3e50;
+  margin-bottom: 20px;
+  font-size: 28px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+/* Container for cards */
+.employee-cards-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 25px;
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* Individual Employee Card */
+.employee-card {
+  width: 100%;
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  padding: 25px;
+  transition: all 0.3s ease;
+  border: 2px solid transparent;
+}
+
+.employee-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 25px rgba(102, 126, 234, 0.3);
+  border-color: #667eea;
+}
+
+/* Card Table */
+.employee-card table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.employee-card table tr {
+  border-bottom: 1px solid #e1e8ed;
+}
+
+.employee-card table tr:last-child {
+  border-bottom: none;
+}
+
+.employee-card table td {
+  padding: 12px 8px;
+  font-size: 14px;
+  color: #2c3e50;
+}
+
+.employee-card table td:first-child {
+  font-weight: 600;
+  color: #667eea;
+  width: 45%;
+}
+
+.employee-card table td:last-child {
+  color: #6c757d;
+}
+
+/* Button Container Row */
+.employee-card table tr:last-child td {
+  padding-top: 20px;
+  border-top: 2px solid #e1e8ed;
+}
+
+/* Edit Button */
+.employee-card button {
+  padding: 10px 24px;
+  border: none;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #ffffff;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 12px rgba(102, 126, 234, 0.3);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+
+.employee-card button:hover {
+  background: linear-gradient(135deg, #764ba2 0%, #667eea 100%);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(102, 126, 234, 0.5);
+}
+
+.employee-card button:active {
+  transform: translateY(0);
+  box-shadow: 0 4px 12px rgba(102, 126, 234, 0.3);
+}
+
+.employee-card td button + button {
+  margin-left: 12px;
+}
+
+
+/* Empty State */
+.no-employees {
+  text-align: center;
+  padding: 60px 20px;
+  color: #a0aec0;
+  font-size: 18px;
+  font-weight: 500;
+  font-style: italic;
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  h1 {
+    font-size: 26px;
+  }
+
+  .employee-cards-container {
+    grid-template-columns: 1fr;
+    gap: 20px;
+    padding: 0 10px;
+  }
+
+  .employee-card {
+    padding: 20px;
+  }
+
+  .employee-card table td {
+    padding: 10px 5px;
+    font-size: 13px;
+  }
+
+  .employee-card button {
+    padding: 8px 20px;
+    font-size: 13px;
+  }
+}
+
+@media (max-width: 576px) {
+  body {
+    padding: 20px 10px;
+  }
+
+  h1 {
+    font-size: 24px;
+    margin-bottom: 30px;
+  }
+
+  .employee-card table td:first-child {
+    width: 40%;
+    font-size: 12px;
+  }
+
+  .employee-card table td:last-child {
+    font-size: 12px;
+  }
+}
+
+
+/* Delete Button Styling */
+.employee-card td button:first-child {
+  background: linear-gradient(135deg, #ff5f6d 0%, #ff9f9f 100%); /* Reddish to bluish-ish gradient */
+  color: #ffffff;
+  box-shadow: 0 4px 12px rgba(255, 95, 109, 0.3);
+}
+
+.employee-card td button:first-child:hover {
+  background: linear-gradient(135deg, #fa8080 0%, #ff5f6d 100%);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(255, 95, 109, 0.5);
+}
+
+.employee-card td button:first-child:active {
+  transform: translateY(0);
+  box-shadow: 0 4px 12px rgba(255, 95, 109, 0.3);
+}
+
+
+/* Back Button */
+.back-button {
+  padding: 6px 15px;
+  border-radius: 8px;
+  border: none;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: #fff;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 4px 10px rgba(102, 126, 234, 0.4);
+  transition: all 0.3s ease;
+  margin-right: 20px;
+}
+
+.back-button:hover {
+  background: linear-gradient(135deg, #764ba2 0%, #667eea 100%);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 15px rgba(102, 126, 234, 0.6);
+}
+
+.back-button:active {
+  transform: translateY(0);
+  box-shadow: 0 2px 8px rgba(102, 126, 234, 0.4);
+}
+
+.form-header {
+  text-align: center;
+  display: flex;
+  align-items: center;       /* vertically center the button and heading */
+  justify-content: flex-start; /* heading stays next to button */
+  gap: 150px;                  /* space between button and heading */
+  margin-bottom: 20px;
+}
+
+.form-header h1 {
+  margin: 0;                  /* remove default margin */
+  font-size: 28px;
+  color: #2c3e50;
+  font-weight: 600;
+}

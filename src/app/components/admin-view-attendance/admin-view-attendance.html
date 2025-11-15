@@ -1,0 +1,101 @@
+<h1>All Attendances</h1>
+
+<div *ngIf="(attendance$ | async) as attendances">
+
+
+  <div>
+  <h2>Pending Attendance</h2>
+  <div *ngIf="pendingAttendances(attendances).length === 0" class="no-tasks">
+    No pending attendances found.
+  </div>
+  <div class="tasks-wrapper">
+    <div *ngFor="let att of pendingAttendances(attendances)" class="task-vertical-table">
+      <table style="width:100%;">
+        <tbody>
+        <tr>
+          <th>ID</th>
+          <td>{{ att.id }}</td>
+        </tr>
+        <tr>
+          <th>Date</th>
+          <td>{{ att.todayDate | date:'shortDate' }}</td>
+        </tr>
+        <tr>
+          <th>Status</th>
+          <td>{{ att.approvalStatus }}</td>
+        </tr>
+        <tr *ngIf="att.approvalStatus === 'Pending'">
+          <th>Actions</th>
+          <td>
+            <button (click)="approveAttendance(att)">Approve</button>
+            <button  (click)="rejectAttendance(att)">Reject</button>
+          </td>
+        </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+  </div>
+
+
+  <!-- Completed Tasks Section -->
+  <div>
+    <h2>Approved Attendance</h2>
+    <div *ngIf="approvedAttendances(attendances).length === 0" class="no-tasks">
+      No completed tasks yet.
+    </div>
+    <div class="tasks-wrapper">
+      <div *ngFor="let att of approvedAttendances(attendances)" class="task-vertical-table completed">
+        <table style="width:100%;">
+          <tbody>
+          <tr>
+            <th>ID</th>
+            <td>{{ att.id }}</td>
+          </tr>
+          <tr>
+            <th>Date</th>
+            <td>{{ att.todayDate | date:'shortDate' }}</td>
+          </tr>
+          <tr>
+            <th>Status</th>
+            <td>{{ att.approvalStatus }}</td>
+          </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+
+
+  <!-- Rejected Attendance Section -->
+  <div>
+    <h2>Rejected Attendance</h2>
+    <div *ngIf="rejectedAttendances(attendances).length === 0" class="no-tasks">
+      No attendance rejected yet.
+    </div>
+    <div class="tasks-wrapper">
+      <div *ngFor="let att of rejectedAttendances(attendances)" class="task-vertical-table completed">
+        <table style="width:100%;">
+          <tbody>
+          <tr>
+            <th>ID</th>
+            <td>{{ att.id }}</td>
+          </tr>
+          <tr>
+            <th>Date</th>
+            <td>{{ att.todayDate | date:'shortDate' }}</td>
+          </tr>
+          <tr>
+            <th>Status</th>
+            <td>{{ att.approvalStatus }}</td>
+          </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+
+
+
+
+</div>

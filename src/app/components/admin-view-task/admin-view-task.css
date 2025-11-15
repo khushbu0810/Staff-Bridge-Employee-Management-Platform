@@ -1,0 +1,227 @@
+/* Light Theme - Admin Tasks Cards Styling */
+
+body {
+  background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+  min-height: 100vh;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  padding: 40px 20px;
+}
+
+h1 {
+  text-align: center;
+  color: #2c3e50;
+  margin-bottom: 30px;
+  font-size: 32px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+/* Tasks Container - Grid Layout */
+.tasks-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(380px, 1fr));
+  gap: 25px;
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* Task Card */
+.task-card {
+  border-radius: 12px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+  padding: 18px;
+  transition: all 0.3s ease;
+  border-left: 4px solid #667eea;
+}
+
+.task-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 4px 15px rgba(102, 126, 234, 0.2);
+}
+
+/* Card Table */
+.task-card table {
+  width: 100%;
+  border-collapse: collapse;
+  table-layout: fixed;
+  border: none;
+}
+
+.task-card table tr {
+  border-bottom: 1px solid #e8ebed;
+}
+
+.task-card table tr:last-child {
+  border-bottom: none;
+}
+
+.task-card table th,
+.task-card table td {
+  padding: 10px 12px;
+  font-size: 14px;
+  text-align: left;
+  border: none;
+}
+
+/* Table Headers (Labels) */
+.task-card table th {
+  font-weight: 600;
+  color: #667eea;
+  width: 28%;
+}
+
+/* Table Data (Values) */
+.task-card table td {
+  color: #6c757d;
+  font-weight: 500;
+  width: 72%;
+}
+
+/* Priority Row Styling */
+.task-card table tr:has(th:contains("Priority")) td {
+  font-weight: 600;
+  text-transform: uppercase;
+  font-size: 12px;
+  letter-spacing: 0.5px;
+}
+
+/* Status Row Styling */
+.task-card table tr:has(th:contains("Status")) td {
+  font-weight: 600;
+  text-transform: uppercase;
+  font-size: 12px;
+  letter-spacing: 0.5px;
+}
+
+/* Action Buttons Row */
+.task-card table tr:last-child td {
+  padding-top: 15px;
+  border-top: 2px solid #e8ebed;
+}
+
+/* Buttons Container */
+.task-card table button {
+  padding: 8px 16px;
+  border: none;
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-right: 8px;
+}
+
+/* Edit Button */
+.task-card table button:first-child {
+  background: linear-gradient(135deg, #48bb78 0%, #38a169 100%);
+  color: #ffffff;
+  box-shadow: 0 2px 8px rgba(72, 187, 120, 0.3);
+}
+
+.task-card table button:first-child:hover {
+  background: linear-gradient(135deg, #38a169 0%, #2f855a 100%);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(72, 187, 120, 0.5);
+}
+
+/* Delete Button */
+.task-card table button:last-child {
+  background: linear-gradient(135deg, #f56565 0%, #e53e3e 100%);
+  color: #ffffff;
+  box-shadow: 0 2px 8px rgba(245, 101, 101, 0.3);
+}
+
+.task-card table button:last-child:hover {
+  background: linear-gradient(135deg, #e53e3e 0%, #c53030 100%);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(245, 101, 101, 0.5);
+}
+
+.task-card table button:active {
+  transform: translateY(0);
+}
+
+/* No Tasks Message */
+.no-tasks {
+  text-align: center;
+  padding: 50px 20px;
+  color: #a0aec0;
+  font-size: 18px;
+  font-weight: 500;
+  font-style: italic;
+  background: #fafbfc;
+  border-radius: 12px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+  max-width: 600px;
+  margin: 0 auto;
+  border-left: 4px solid #f59e0b;
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+  .tasks-container {
+    grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+    gap: 20px;
+  }
+}
+
+@media (max-width: 768px) {
+  h1 {
+    font-size: 26px;
+  }
+
+  .tasks-container {
+    grid-template-columns: 1fr;
+    padding: 0 10px;
+  }
+
+  .task-card {
+    padding: 18px;
+  }
+
+  .task-card table th {
+    width: 32%;
+    font-size: 13px;
+  }
+
+  .task-card table td {
+    width: 68%;
+    font-size: 13px;
+  }
+
+  .task-card table button {
+    padding: 7px 14px;
+    font-size: 12px;
+    margin-right: 6px;
+  }
+}
+
+@media (max-width: 576px) {
+  body {
+    padding: 20px 10px;
+  }
+
+  h1 {
+    font-size: 24px;
+  }
+
+  .task-card table th {
+    width: 35%;
+    font-size: 12px;
+  }
+
+  .task-card table td {
+    width: 65%;
+    font-size: 12px;
+  }
+
+  .task-card table button {
+    padding: 6px 12px;
+    font-size: 11px;
+    margin-right: 5px;
+  }
+}

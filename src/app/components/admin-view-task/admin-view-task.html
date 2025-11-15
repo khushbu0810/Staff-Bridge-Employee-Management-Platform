@@ -1,0 +1,57 @@
+<h1>All Tasks</h1>
+
+<div *ngIf="(task$ | async) as tasks">
+
+  <div *ngIf="tasks.length === 0" class="no-tasks">
+    No tasks found.
+  </div>
+
+  <div class="tasks-container">
+    <div *ngFor="let task of tasks" class="task-card">
+      <table style="width:100%;">
+        <tbody>
+        <tr>
+          <th>Task Name</th>
+          <td>{{ task.taskName }}</td>
+        </tr>
+        <tr>
+          <th>Description</th>
+          <td>{{ task.description }}</td>
+        </tr>
+        <tr>
+          <th>Start Date</th>
+          <td>{{ task.startDate | date:'shortDate' }}</td>
+        </tr>
+        <tr>
+          <th>Due Date</th>
+          <td>{{ task.dueDate | date:'shortDate' }}</td>
+        </tr>
+        <tr>
+          <th>Completed Date</th>
+          <td>{{ task.completedDate ? (task.completedDate | date:'shortDate') : '-' }}</td>
+        </tr>
+        <tr>
+          <th>Status</th>
+          <td>{{ task.status }}</td>
+        </tr>
+        <tr>
+          <th>Priority</th>
+          <td>{{ task.priority }}</td>
+        </tr>
+        <tr>
+          <th>Assigned By</th>
+          <td>{{ task.assignee }}</td>
+        </tr>
+        <tr>
+          <th>Actions</th>
+          <td>
+            <button (click)="editTask(task.id)">Edit</button>
+            <button (click)="deleteTask(task.id)">Delete</button>
+          </td>
+        </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+</div>

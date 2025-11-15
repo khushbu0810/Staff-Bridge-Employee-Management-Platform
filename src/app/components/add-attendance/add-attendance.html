@@ -1,0 +1,33 @@
+<form id="attendance-form" class="attendance-form" [formGroup]="attendanceForm" (ngSubmit)="addOrUpdate()">
+  <h1>{{ editingId ? 'Update Attendance' : 'Apply Attendance' }}</h1>
+
+  <div>
+    <label for="todayDate">Date</label><br>
+    <input type="date" id="todayDate" formControlName="todayDate">
+    <div class="error-message" *ngIf="f['todayDate'].touched && f['todayDate'].invalid">
+      <div *ngIf="f['todayDate'].errors?.['required']">Date is required</div>
+    </div>
+  </div>
+
+  <div>
+    <label for="checkInTime">Check-In Time</label><br>
+    <input type="time" id="checkInTime" formControlName="checkInTime" >
+    <div class="error-message" *ngIf="f['checkInTime'].touched && f['checkInTime'].invalid">
+      <div *ngIf="f['checkInTime'].errors?.['required']">Check-In Time is required</div>
+    </div>
+  </div>
+
+  <div>
+    <label for="checkOutTime">Check-Out Time</label><br>
+    <input type="time" id="checkOutTime" formControlName="checkOutTime" >
+    <div class="error-message" *ngIf="f['checkOutTime'].touched && f['checkOutTime'].invalid">
+      <div *ngIf="f['checkOutTime'].errors?.['required']">Check-Out Time is required</div>
+    </div>
+  </div>
+
+  <input type="hidden" formControlName="approvalStatus" value="Pending">
+
+  <div>
+    <button type="submit">{{ editingId ? 'Update Attendance' : 'Apply Attendance' }}</button>
+  </div>
+</form>

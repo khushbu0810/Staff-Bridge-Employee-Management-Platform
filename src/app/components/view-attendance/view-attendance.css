@@ -1,0 +1,288 @@
+/* Light Theme - Attendance Records Table Styling */
+
+body {
+  background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+  min-height: 100vh;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  padding: 40px 20px;
+}
+
+h1 {
+  text-align: center;
+  color: #2c3e50;
+  margin-bottom: 30px;
+  font-size: 32px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+/* Table Container */
+table {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  background: #ffffff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+  border-collapse: collapse;
+  border: none;
+}
+
+/* Table Header */
+thead {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+thead tr th {
+  padding: 18px 15px;
+  text-align: left;
+  font-size: 14px;
+  font-weight: 600;
+  color: #ffffff;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  border: none;
+  background: transparent;
+}
+
+/* Actions Column Header - Center aligned */
+thead tr th:nth-child(6) {
+  text-align: center;
+}
+
+/* Table Body */
+tbody tr {
+  transition: all 0.3s ease;
+  border-bottom: 1px solid #e1e8ed;
+}
+
+tbody tr:hover {
+  background: linear-gradient(90deg, #f8f9fa 0%, #e9ecef 100%);
+  transform: scale(1.01);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+tbody tr:last-child {
+  border-bottom: none;
+}
+
+tbody tr td {
+  padding: 16px 15px;
+  color: #2c3e50;
+  font-size: 14px;
+  border: none;
+}
+
+/* Empty State Row */
+tbody tr td[colspan] {
+  text-align: center;
+  padding: 60px 20px;
+  color: #a0aec0;
+  font-size: 18px;
+  font-weight: 500;
+  font-style: italic;
+  background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+}
+
+/* Alternating Row Colors */
+tbody tr:nth-child(even) {
+  background: #f8f9fa;
+}
+
+tbody tr:nth-child(odd) {
+  background: #ffffff;
+}
+
+/* Specific Column Styling */
+/* Date Column */
+tbody tr td:nth-child(1) {
+  font-weight: 600;
+  color: #667eea;
+}
+
+/* Check-In Time Column */
+tbody tr td:nth-child(2) {
+  font-weight: 500;
+  color: #10b981;
+}
+
+/* Check-Out Time Column */
+tbody tr td:nth-child(3) {
+  font-weight: 500;
+  color: #ef4444;
+}
+
+/* Total Hours Column */
+tbody tr td:nth-child(4) {
+  font-weight: 600;
+  color: #2c3e50;
+  text-align: center;
+  font-size: 15px;
+  background: linear-gradient(135deg, rgba(102, 126, 234, 0.1) 0%, rgba(118, 75, 162, 0.1) 100%);
+}
+
+/* Status Column with Color Coding */
+tbody tr td:nth-child(5) {
+  font-weight: 600;
+  text-transform: uppercase;
+  font-size: 12px;
+  letter-spacing: 0.5px;
+  text-align: center;
+}
+
+/* Status Colors - Default Pending */
+tbody tr td:nth-child(5) {
+  color: #f59e0b;
+}
+
+/* You can add these classes via Angular if needed */
+tbody tr.approved td:nth-child(5) {
+  color: #10b981;
+}
+
+tbody tr.rejected td:nth-child(5) {
+  color: #ef4444;
+}
+
+/* Action Buttons Column */
+tbody tr td:nth-child(6) {
+  text-align: center;
+  padding: 12px 8px;
+  white-space: nowrap;
+}
+
+/* Button Styling */
+table button {
+  padding: 8px 16px;
+  border: none;
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  min-width: 80px;
+  margin: 0 4px;
+}
+
+/* Edit Button */
+tbody tr td:nth-child(6) button:first-child {
+  background: linear-gradient(135deg, #48bb78 0%, #38a169 100%);
+  color: #ffffff;
+  box-shadow: 0 2px 8px rgba(72, 187, 120, 0.3);
+}
+
+tbody tr td:nth-child(6) button:first-child:hover {
+  background: linear-gradient(135deg, #38a169 0%, #2f855a 100%);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(72, 187, 120, 0.5);
+}
+
+/* Delete Button */
+tbody tr td:nth-child(6) button:last-child {
+  background: linear-gradient(135deg, #f56565 0%, #e53e3e 100%);
+  color: #ffffff;
+  box-shadow: 0 2px 8px rgba(245, 101, 101, 0.3);
+}
+
+tbody tr td:nth-child(6) button:last-child:hover {
+  background: linear-gradient(135deg, #e53e3e 0%, #c53030 100%);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(245, 101, 101, 0.5);
+}
+
+table button:active {
+  transform: translateY(0);
+}
+
+
+/* Responsive Design */
+@media (max-width: 1200px) {
+  table {
+    font-size: 13px;
+  }
+
+  thead tr th,
+  tbody tr td {
+    padding: 14px 10px;
+  }
+}
+
+/* Screens between 801px and 810px */
+@media (min-width: 801px) and (max-width: 810px) {
+  body {
+    padding: 20px 15px;
+  }
+
+  h1 {
+    font-size: 24px;
+    margin-bottom: 25px;
+  }
+
+  table {
+    font-size: 13px;
+  }
+
+  thead tr th,
+  tbody tr td {
+    padding: 12px 8px;
+  }
+
+  table button {
+    padding: 6px 10px;
+    font-size: 11px;
+    min-width: 60px;
+  }
+}
+
+
+@media (max-width: 992px) {
+  body {
+    padding: 20px 10px;
+  }
+
+  h1 {
+    font-size: 26px;
+  }
+
+  table {
+    display: block;
+    overflow-x: auto;
+    white-space: nowrap;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  thead tr th,
+  tbody tr td {
+    padding: 12px 8px;
+    font-size: 12px;
+  }
+
+  table button {
+    padding: 6px 12px;
+    font-size: 11px;
+    min-width: 70px;
+  }
+}
+
+/* Scrollbar Styling */
+table::-webkit-scrollbar {
+  height: 8px;
+}
+
+table::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border-radius: 10px;
+}
+
+table::-webkit-scrollbar-thumb {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  border-radius: 10px;
+}
+
+table::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(135deg, #764ba2 0%, #667eea 100%);
+}

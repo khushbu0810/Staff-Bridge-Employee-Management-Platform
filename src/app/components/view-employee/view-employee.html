@@ -1,0 +1,64 @@
+<h5>My Profile</h5>
+  <div class="employee-cards-container">
+    <div *ngIf="employee$ | async as emp; else loading">
+
+      <div *ngIf="emp; else noEmployee">
+        <div class="employee-card">
+        <table>
+          <tr>
+            <td>First Name</td>
+            <td>{{ emp.firstName }}</td>
+          </tr>
+          <tr>
+            <td>Last Name</td>
+            <td>{{ emp.lastName }}</td>
+          </tr>
+          <tr>
+            <td>Email</td>
+            <td>{{ emp.email }}</td>
+          </tr>
+          <tr>
+            <td>Gender</td>
+            <td>{{ emp.gender }}</td>
+          </tr>
+          <tr>
+            <td>Phone Number</td>
+            <td>{{ emp.phoneNumber }}</td>
+          </tr>
+          <tr>
+            <td>Address</td>
+            <td>{{ emp.address }}</td>
+          </tr>
+          <tr>
+            <td>Designation</td>
+            <td>{{ emp.designation }}</td>
+          </tr>
+          <tr>
+            <td>Date Of Joining</td>
+            <td>{{ emp.dateOfJoining | date:'shortDate' }}</td>
+          </tr>
+          <tr>
+            <td>Department</td>
+            <td>{{ emp.department }}</td>
+          </tr>
+          <tr>
+            <td>Role</td>
+            <td>{{ emp.role }}</td>
+          </tr>
+          <tr>
+            <td colspan="2" style="text-align:center;">
+              <button (click)="editEmployee(emp.id)">Edit</button>
+            </td>
+          </tr>
+        </table>
+        </div>
+      </div>
+      </div>
+  </div>
+<ng-template #noEmployee>
+  <div class="no-employees">No employee found.</div>
+</ng-template>
+
+<ng-template #loading>
+  <p class>Loading profile...</p>
+</ng-template>
