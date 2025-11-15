@@ -1,0 +1,264 @@
+/* Light Theme - User Tasks Vertical Table Styling */
+
+body {
+  background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+  min-height: 100vh;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  padding: 40px 20px;
+}
+
+h1 {
+  text-align: center;
+  color: #2c3e50;
+  margin-bottom: 40px;
+  font-size: 32px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+h2 {
+  font-size: 24px;
+  font-weight: 600;
+  color: #2c3e50;
+  margin-bottom: 20px;
+  padding-left: 10px;
+}
+
+/* Tasks Container - Grid Layout */
+.tasks-wrapper {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(380px, 1fr));
+  gap: 100px;
+  max-width: 1400px;
+  margin: 0 auto 30px auto;
+  padding: 0 20px;
+}
+
+/* Task Vertical Table Container */
+.task-vertical-table {
+  width: 100%;
+  background: #fafbfc;
+  border-radius: 12px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+  padding: 18px;
+  transition: all 0.3s ease;
+  border-left: 4px solid #667eea;
+}
+
+.task-vertical-table:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 4px 15px rgba(102, 126, 234, 0.2);
+}
+
+/* Completed Task Styling */
+.task-vertical-table.completed {
+  background: #f5f7f9;
+  border-left-color: #10b981;
+  opacity: 0.9;
+}
+
+.task-vertical-table.completed:hover {
+  opacity: 1;
+}
+
+/* Table Styling */
+.task-vertical-table table {
+  width: 100%;
+  border-collapse: collapse;
+  table-layout: fixed;
+}
+
+.task-vertical-table table tr {
+  border-bottom: 1px solid #e8ebed;
+}
+
+.task-vertical-table table tr:last-child {
+  border-bottom: none;
+}
+
+.task-vertical-table table th,
+.task-vertical-table table td {
+  padding: 10px 12px;
+  font-size: 14px;
+  text-align: left;
+}
+
+/* Table Headers (Labels) */
+.task-vertical-table table th {
+  font-weight: 600;
+  color: #667eea;
+  width: 28%;
+}
+
+/* Table Data (Values) */
+.task-vertical-table table td {
+  color: #6c757d;
+  font-weight: 500;
+  width: 72%;
+}
+
+/* Priority Cell Colors */
+.task-vertical-table table td.high {
+  color: #ef4444;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.task-vertical-table table td.medium {
+  color: #f59e0b;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.task-vertical-table table td.low {
+  color: #10b981;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+/* Action Buttons */
+.task-vertical-table table button {
+  padding: 10px 24px;
+  border: none;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: #ffffff;
+}
+
+/* Done Button (Pending Tasks) */
+.task-vertical-table:not(.completed) table button {
+  background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+  box-shadow: 0 4px 12px rgba(16, 185, 129, 0.3);
+}
+
+.task-vertical-table:not(.completed) table button:hover {
+  background: linear-gradient(135deg, #059669 0%, #047857 100%);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(16, 185, 129, 0.5);
+}
+
+/* Remove Button (Completed Tasks) */
+.task-vertical-table.completed table button {
+  background: linear-gradient(135deg, #f56565 0%, #e53e3e 100%);
+  box-shadow: 0 4px 12px rgba(245, 101, 101, 0.3);
+}
+
+.task-vertical-table.completed table button:hover {
+  background: linear-gradient(135deg, #e53e3e 0%, #c53030 100%);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(245, 101, 101, 0.5);
+}
+
+.task-vertical-table table button:active {
+  transform: translateY(0);
+}
+
+/* HR Separator */
+hr {
+  border: none;
+  border-top: 1px solid rgba(102, 126, 234, 0.15);
+  margin: 30px auto;
+  max-width: 1400px;
+}
+
+/* No Tasks Message */
+.no-tasks {
+  text-align: center;
+  padding: 30px 20px;
+  color: #a0aec0;
+  font-size: 16px;
+  font-weight: 500;
+  font-style: italic;
+  background: #fafbfc;
+  border-radius: 12px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+  max-width: 1400px;
+  margin: 0 auto 20px auto;
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+  .tasks-wrapper {
+    grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+    gap: 20px;
+  }
+}
+
+@media (max-width: 768px) {
+  h1 {
+    font-size: 26px;
+    margin-bottom: 30px;
+  }
+
+  h2 {
+    font-size: 20px;
+    margin-bottom: 20px;
+  }
+
+  .tasks-wrapper {
+    grid-template-columns: 1fr;
+    padding: 0 10px;
+  }
+
+  .task-vertical-table {
+    padding: 20px;
+  }
+
+  .task-vertical-table table th {
+    width: 30%;
+    font-size: 14px;
+    padding: 12px 10px;
+  }
+
+  .task-vertical-table table td {
+    width: 70%;
+    font-size: 14px;
+    padding: 12px 10px;
+  }
+
+  .task-vertical-table table button {
+    padding: 8px 20px;
+    font-size: 13px;
+  }
+}
+
+@media (max-width: 576px) {
+  body {
+    padding: 20px 10px;
+  }
+
+  h1 {
+    font-size: 24px;
+  }
+
+  h2 {
+    font-size: 18px;
+  }
+
+  .task-vertical-table {
+    padding: 18px;
+  }
+
+  .task-vertical-table table th {
+    width: 35%;
+    font-size: 13px;
+    padding: 10px 8px;
+  }
+
+  .task-vertical-table table td {
+    width: 65%;
+    font-size: 13px;
+    padding: 10px 8px;
+  }
+
+  .task-vertical-table table button {
+    padding: 8px 16px;
+    font-size: 12px;
+  }
+}

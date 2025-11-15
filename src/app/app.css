@@ -1,0 +1,344 @@
+/* Complete Dashboard Layout - Light Theme */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+  min-height: 100vh;
+}
+
+/* Layout Container for Logged In Users */
+.layout-container {
+  display: flex;
+  min-height: 100vh;
+  width: 100%;
+  position: relative;
+}
+
+/* Main Content Area */
+.layout-container .main-content {
+  flex: 1;
+  padding: 10px 4px 40px 40px;
+  min-height: 100vh;
+  width: 100%;
+  margin-left: 0;
+  transition: all 0.3s ease;
+}
+
+/* Welcome Heading for User/Admin */
+.main-content > h2 {
+  font-size: 25px;
+  font-weight: 700;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  letter-spacing: 0.1px;
+  margin-bottom: 40px;
+  text-align: right;
+  animation: fadeInSlide 0.8s ease-out;
+}
+
+/* Yellow emoji */
+.main-content > h2 .emoji {
+  background: none;
+  -webkit-text-fill-color: #ffd700;
+  -webkit-background-clip: unset;
+  background-clip: unset;
+}
+
+/* Welcome Heading Animation */
+@keyframes fadeInSlide {
+  0% {
+    opacity: 0;
+    transform: translateX(-30px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+/* Hamburger Menu Button */
+.hamburger-menu {
+  position: fixed;
+  top: 20px;
+  left: 20px;
+  z-index: 1002;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: #ffffff;
+  border: none;
+  padding: 12px 15px;
+  border-radius: 8px;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(102, 126, 234, 0.4);
+  transition: all 0.3s ease;
+}
+
+.hamburger-menu:hover {
+  transform: scale(1.05);
+  box-shadow: 0 6px 16px rgba(102, 126, 234, 0.6);
+}
+
+/* Hamburger Icon - Three Lines */
+.hamburger-icon {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  width: 24px;
+}
+
+.hamburger-icon span {
+  display: block;
+  width: 100%;
+  height: 3px;
+  background: #ffffff;
+  border-radius: 2px;
+  transition: all 0.3s ease;
+}
+
+/* Animated hamburger when open */
+.hamburger-menu.open .hamburger-icon span:nth-child(1) {
+  transform: rotate(45deg) translate(6px, 6px);
+}
+
+.hamburger-menu.open .hamburger-icon span:nth-child(2) {
+  opacity: 0;
+}
+
+.hamburger-menu.open .hamburger-icon span:nth-child(3) {
+  transform: rotate(-45deg) translate(6px, -6px);
+}
+
+/* Sidebar Overlay */
+.sidebar-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5);
+  z-index: 1000;
+  opacity: 0;
+  visibility: hidden;
+  transition: all 0.3s ease;
+}
+
+.sidebar-overlay.active {
+  opacity: 1;
+  visibility: visible;
+}
+
+/* User/Admin Sidebar */
+.user-sidebar,
+.admin-sidebar {
+  width: 280px;
+  background: linear-gradient(180deg, #667eea 0%, #764ba2 100%);
+  color: #ffffff;
+  height: 100vh;
+  position: fixed;
+  left: 0;
+  top: 0;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 4px 0 20px rgba(0, 0, 0, 0.1);
+  z-index: 1001;
+  overflow-y: auto;
+  transform: translateX(-100%);
+  transition: transform 0.3s ease;
+}
+
+.user-sidebar.open,
+.admin-sidebar.open {
+  transform: translateX(0);
+}
+
+/* Sidebar Header */
+.sidebar-header {
+  padding: 30px 25px;
+  border-bottom: 2px solid rgba(255, 255, 255, 0.2);
+  margin-top: 60px;
+}
+
+.sidebar-header h3 {
+  font-size: 22px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  margin: 0;
+  color: #ffffff;
+}
+
+/* Sidebar Menu */
+.sidebar-menu {
+  flex: 1;
+  list-style: none;
+  padding: 20px 0;
+  margin: 0;
+}
+
+.sidebar-menu li {
+  margin: 0;
+}
+
+.sidebar-menu li a,
+.sidebar-menu li button {
+  display: block;
+  width: 100%;
+  padding: 16px 25px;
+  color: rgba(255, 255, 255, 0.9);
+  text-decoration: none;
+  font-size: 15px;
+  font-weight: 500;
+  letter-spacing: 0.3px;
+  transition: all 0.3s ease;
+  border-left: 4px solid transparent;
+  cursor: pointer;
+  background: transparent;
+  border: none;
+  border-left: 4px solid transparent;
+  text-align: left;
+}
+
+.sidebar-menu li a:hover,
+.sidebar-menu li button:hover {
+  background: rgba(255, 255, 255, 0.15);
+  border-left-color: #ffffff;
+  color: #ffffff;
+  padding-left: 30px;
+}
+
+.sidebar-menu li a.active {
+  background: rgba(255, 255, 255, 0.2);
+  border-left-color: #ffffff;
+  color: #ffffff;
+  font-weight: 600;
+}
+
+/* Sidebar Footer */
+.sidebar-footer {
+  padding: 20px 25px;
+  border-top: 2px solid rgba(255, 255, 255, 0.2);
+}
+
+/* Logout Button */
+.logout-btn {
+  width: 100%;
+  padding: 14px;
+  background: linear-gradient(135deg, #f56565 0%, #e53e3e 100%);
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  box-shadow: 0 4px 12px rgba(245, 101, 101, 0.3);
+}
+
+.logout-btn:hover {
+  background: linear-gradient(135deg, #e53e3e 0%, #c53030 100%);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(245, 101, 101, 0.5);
+}
+
+.logout-btn:active {
+  transform: translateY(0);
+  box-shadow: 0 4px 12px rgba(245, 101, 101, 0.3);
+}
+
+/* Scrollbar Styling */
+.user-sidebar::-webkit-scrollbar,
+.admin-sidebar::-webkit-scrollbar {
+  width: 6px;
+}
+
+.user-sidebar::-webkit-scrollbar-track,
+.admin-sidebar::-webkit-scrollbar-track {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.user-sidebar::-webkit-scrollbar-thumb,
+.admin-sidebar::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.3);
+  border-radius: 10px;
+}
+
+.user-sidebar::-webkit-scrollbar-thumb:hover,
+.admin-sidebar::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.5);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .hamburger-menu {
+    top: 15px;
+    left: 15px;
+    padding: 10px 12px;
+  }
+
+  .hamburger-icon {
+    width: 20px;
+    gap: 3px;
+  }
+
+  .hamburger-icon span {
+    height: 2px;
+  }
+
+  .user-sidebar,
+  .admin-sidebar {
+    width: 250px;
+  }
+
+  .sidebar-header {
+    padding: 25px 20px;
+    margin-top: 50px;
+  }
+
+  .sidebar-header h3 {
+    font-size: 20px;
+  }
+
+  .sidebar-menu li a,
+  .sidebar-menu li button {
+    font-size: 14px;
+    padding: 14px 20px;
+  }
+
+  .sidebar-menu li a:hover,
+  .sidebar-menu li button:hover {
+    padding-left: 25px;
+  }
+
+  .layout-container .main-content {
+    padding: 10px 4px 40px 40px;
+  }
+
+  .main-content > h2 {
+    font-size: 25px;
+    padding: 4px;
+  }
+}
+
+@media (max-width: 576px) {
+  .user-sidebar,
+  .admin-sidebar {
+    width: 280px;
+  }
+
+  .layout-container .main-content {
+    padding: 10px 4px 40px 40px;
+  }
+
+  .main-content > h2 {
+    font-size: 24px;
+    padding: 5px;
+  }
+}

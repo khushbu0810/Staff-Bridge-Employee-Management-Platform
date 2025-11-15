@@ -1,0 +1,224 @@
+/* Light Theme - User Attendance Records Table Styling */
+
+body {
+  background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+  min-height: 100vh;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  padding: 40px 20px;
+}
+
+h1 {
+  text-align: center;
+  color: #2c3e50;
+  margin-bottom: 30px;
+  font-size: 25px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+/* Table Container */
+table {
+  width: 90%;
+  max-width: 1200px;
+  margin: 0 auto;
+  background: #fafbfc;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+  border-collapse: collapse;
+  border: none;
+}
+
+/* Table Header */
+thead {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+thead tr th {
+  padding: 16px 15px;
+  text-align: left;
+  font-size: 14px;
+  font-weight: 600;
+  color: #ffffff;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  border: none;
+  background: transparent;
+}
+
+/* Actions Column Header - Center aligned */
+thead tr th:nth-child(6) {
+  text-align: center;
+}
+
+/* Table Body */
+tbody tr {
+  transition: all 0.3s ease;
+  border-bottom: 1px solid #e8ebed;
+}
+
+tbody tr:hover {
+  background: linear-gradient(90deg, #f5f7f9 0%, #e9ecef 100%);
+  transform: scale(1.005);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+tbody tr:last-child {
+  border-bottom: none;
+}
+
+tbody tr td {
+  padding: 14px 15px;
+  color: #2c3e50;
+  font-size: 14px;
+  border: none;
+}
+
+/* Empty State Row */
+tbody tr td[colspan] {
+  text-align: center;
+  padding: 50px 20px;
+  color: #a0aec0;
+  font-size: 16px;
+  font-weight: 500;
+  font-style: italic;
+  background: linear-gradient(135deg, #f5f7f9 0%, #e9ecef 100%);
+}
+
+/* Alternating Row Colors */
+tbody tr:nth-child(even) {
+  background: #f5f7f9;
+}
+
+tbody tr:nth-child(odd) {
+  background: #fafbfc;
+}
+
+/* Specific Column Styling */
+/* Date Column */
+tbody tr td:nth-child(1) {
+  font-weight: 600;
+  color: #667eea;
+}
+
+/* Check-In Time Column */
+tbody tr td:nth-child(2) {
+  font-weight: 500;
+  color: #10b981;
+}
+
+/* Check-Out Time Column */
+tbody tr td:nth-child(3) {
+  font-weight: 500;
+  color: #ef4444;
+}
+
+/* Total Hours Column */
+tbody tr td:nth-child(4) {
+  font-weight: 600;
+  color: #2c3e50;
+  text-align: center;
+  font-size: 15px;
+  background: linear-gradient(135deg, rgba(102, 126, 234, 0.08) 0%, rgba(118, 75, 162, 0.08) 100%);
+}
+
+/* Status Column with Color Coding */
+tbody tr td:nth-child(5) {
+  font-weight: 600;
+  text-transform: uppercase;
+  font-size: 12px;
+  letter-spacing: 0.5px;
+  text-align: center;
+  color: #f59e0b;
+}
+
+/* Actions Column */
+tbody tr td:nth-child(6) {
+  text-align: center;
+  padding: 10px 8px;
+  white-space: nowrap;
+}
+
+/* Delete Button */
+table button {
+  padding: 6px 14px;
+  border: none;
+  border-radius: 6px;
+  font-size: 9px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-transform: capitalize;
+  letter-spacing: 0.5px;
+  background: linear-gradient(135deg, #f56565 0%, #e53e3e 100%);
+  color: #ffffff;
+  box-shadow: 0 2px 8px rgba(245, 101, 101, 0.3);
+}
+
+table button:hover {
+  background: linear-gradient(135deg, #e53e3e 0%, #c53030 100%);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(245, 101, 101, 0.5);
+}
+
+table button:active {
+  transform: translateY(0);
+  box-shadow: 0 2px 8px rgba(245, 101, 101, 0.3);
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+  table {
+    width: 95%;
+    font-size: 13px;
+  }
+
+  thead tr th,
+  tbody tr td {
+    padding: 12px 10px;
+  }
+}
+
+@media (max-width: 768px) {
+  body {
+    padding: 20px 10px;
+  }
+
+  h1 {
+    font-size: 22px;
+  }
+
+  table {
+    width: 100%;
+    display: block;
+    overflow-x: auto;
+    white-space: nowrap;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  thead tr th,
+  tbody tr td {
+    padding: 10px 8px;
+    font-size: 12px;
+  }
+}
+
+/* Scrollbar Styling */
+table::-webkit-scrollbar {
+  height: 6px;
+}
+
+table::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border-radius: 10px;
+}
+
+table::-webkit-scrollbar-thumb {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  border-radius: 10px;
+}
+
+table::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(135deg, #764ba2 0%, #667eea 100%);
+}

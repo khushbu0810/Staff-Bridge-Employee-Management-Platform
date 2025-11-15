@@ -1,0 +1,31 @@
+<!-- Hamburger Menu Button -->
+<button class="hamburger-menu" [class.open]="isSidebarOpen" (click)="toggleSidebar()">
+  <div class="hamburger-icon">
+    <span></span>
+    <span></span>
+    <span></span>
+  </div>
+</button>
+
+<!-- Sidebar Overlay -->
+<div class="sidebar-overlay" [class.active]="isSidebarOpen" (click)="closeSidebar()"></div>
+
+<!-- User Sidebar -->
+<div class="user-sidebar" [class.open]="isSidebarOpen">
+  <div class="sidebar-header">
+    <h3>Welcome, {{username}}</h3>
+  </div>
+
+  <ul class="sidebar-menu">
+    <li><a routerLink="/view-employee" (click)="closeSidebar()">Profile</a></li>
+    <li><a routerLink="/view-task" (click)="closeSidebar()">View Assigned Tasks</a></li>
+    <li><a routerLink="/add-attendance" (click)="closeSidebar()">Apply Attendance</a></li>
+    <li><a routerLink="/user-view-attendance" (click)="closeSidebar()">View Attendance History</a></li>
+    <li><a routerLink="/add-leave" (click)="closeSidebar()">Leave Request</a></li>
+    <li><a routerLink="/view-leave" (click)="closeSidebar()">View Leaves History</a></li>
+  </ul>
+
+  <div class="sidebar-footer">
+    <button class="logout-btn" (click)="onLogout()">Logout</button>
+  </div>
+</div>

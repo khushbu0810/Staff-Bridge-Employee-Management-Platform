@@ -1,0 +1,80 @@
+<h1>All Tasks</h1>
+
+<div *ngIf="(task$ | async) as tasks">
+
+  <!-- Pending Tasks Section -->
+  <div>
+    <h2>Pending Tasks</h2>
+    <div *ngIf="pendingTasks(tasks).length === 0" class="no-tasks">
+      No pending tasks found.
+    </div>
+    <div class="tasks-wrapper">
+    <div *ngFor="let task of pendingTasks(tasks)" class="task-vertical-table">
+      <table>
+        <tr>
+          <th>Task Name</th>
+          <td>{{ task.taskName }}</td>
+        </tr>
+        <tr>
+          <th>Description</th>
+          <td>{{ task.description }}</td>
+        </tr>
+        <tr>
+          <th>Due Date</th>
+          <td>{{ task.dueDate | date:'shortDate' }}</td>
+        </tr>
+        <tr>
+          <th>Priority</th>
+          <td [ngClass]="task.priority.toLowerCase()">{{ task.priority }}</td>
+        </tr>
+        <tr>
+          <th>Assigned By</th>
+          <td>{{ task.assignee }}</td>
+        </tr>
+        <tr>
+          <th>Actions</th>
+          <td>
+            <button (click)="markTaskAsDone(task)">✅ Done</button>
+          </td>
+        </tr>
+      </table>
+    </div>
+
+    </div>
+  </div>
+
+  <!-- Completed Tasks Section -->
+  <div>
+    <h2>Completed Tasks</h2>
+    <div *ngIf="completedTasks(tasks).length === 0" class="no-tasks">
+      No completed tasks yet.
+    </div>
+    <div class="tasks-wrapper">
+    <div *ngFor="let task of completedTasks(tasks)" class="task-vertical-table completed">
+      <table>
+        <tr>
+          <th>Task Name</th>
+          <td>{{ task.taskName }}</td>
+        </tr>
+        <tr>
+          <th>Description</th>
+          <td>{{ task.description }}</td>
+        </tr>
+        <tr>
+          <th>Completed On</th>
+          <td>{{ task.completedDate | date:'shortDate' }}</td>
+        </tr>
+        <tr>
+          <th>Priority</th>
+          <td [ngClass]="task.priority.toLowerCase()">{{ task.priority }}</td>
+        </tr>
+        <tr>
+          <th>Assigned By</th>
+          <td>{{ task.assignee }}</td>
+        </tr>
+      </table>
+    </div>
+    </div>
+  </div>
+
+</div>

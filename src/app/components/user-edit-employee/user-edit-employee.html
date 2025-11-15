@@ -1,0 +1,61 @@
+<form id="employee-form" class="employee-form " [formGroup]="employeeForm" (ngSubmit)="UpdateEmployee()">
+  <div class="form-header">
+    <button type="button" class="back-button" (click)="goBack()">&#8592;</button>
+    <h1>Update Profile</h1>
+  </div>
+
+  <div>
+    <input type="text" id="firstName" formControlName="firstName" placeholder="First Name">
+    <div class="error-message" *ngIf="f['firstName'].touched && f['firstName'].invalid">
+      <div *ngIf="f['firstName'].errors?.['required']">First Name is required</div>
+    </div>
+  </div>
+
+  <div>
+    <input type="text" id="lastName" formControlName="lastName" placeholder="Last Name">
+  </div>
+
+  <div>
+    <input type="text" id="email" formControlName="email" placeholder="Email" readonly>
+  </div>
+
+<!--  also readonly gender-->
+  <div>
+    <input type="text" [value]="employeeForm.get('gender')?.value || '-'" readonly >
+  </div>
+
+  <div>
+    <input type="text" id="phoneNumber" formControlName="phoneNumber" placeholder="Phone Number" readonly>
+  </div>
+
+  <div>
+    <input type="text" id="address" formControlName="address" placeholder="Address">
+  </div>
+
+  <div>
+    <input type="text" [value]="employeeForm.get('designation')?.value || '-'" readonly placeholder="Designation">
+  </div>
+
+  <div>
+    <input type="text" [value]="employeeForm.get('department')?.value || '-'" readonly placeholder="Department">
+  </div>
+
+  <div>
+    <input type="text" [value]="employeeForm.get('role')?.value || '-'" readonly placeholder="Role">
+  </div>
+
+<!--  <div>-->
+<!--    <input type="text" id="profilePicture" formControlName="profilePicture" placeholder="Profile Picture">-->
+<!--  </div>-->
+
+  <div>
+    <input type="date" id="dateOfJoining" formControlName="dateOfJoining" placeholder="Date Of Joining" readonly>
+  </div>
+
+  <div>
+    <button type="submit">Update </button>
+  </div>
+
+</form>
+
+

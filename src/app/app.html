@@ -1,0 +1,16 @@
+<div *ngIf="isLoggedIn; else loggedOut" class="layout-container">
+  <app-user-side-bar *ngIf="isUser"></app-user-side-bar>
+  <app-admin-side-bar *ngIf="isAdmin"></app-admin-side-bar>
+
+  <!-- Main content -->
+  <div class="main-content">
+    <h2 *ngIf="isUser">Hi, {{userName}} <span class="emoji">👋</span></h2>
+    <h2 *ngIf="isAdmin">Hi, {{userName}} <span class="emoji">👋</span></h2>
+
+    <router-outlet></router-outlet>
+  </div>
+</div>
+
+<ng-template #loggedOut>
+  <router-outlet></router-outlet> <!-- signup/login pages -->
+</ng-template>

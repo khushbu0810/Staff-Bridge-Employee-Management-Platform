@@ -1,0 +1,34 @@
+<h1>My Leave Requests</h1>
+
+<div *ngIf="(leave$ | async) as leaves">
+
+  <div *ngIf="leaves.length === 0" class="no-leaves">
+    No leave requests found.
+  </div>
+
+  <div class="leave-cards-container">
+    <div *ngFor="let leave of leaves" class="leave-card">
+      <p><strong>Title:</strong> {{ leave.leaveTitle }}</p>
+      <p><strong>Type:</strong> {{ leave.leaveType }}</p>
+      <p><strong>Start Date:</strong> {{ leave.startDate | date:'shortDate' }}</p>
+      <p><strong>End Date:</strong> {{ leave.endDate | date:'shortDate' }}</p>
+      <p><strong>Number of Days:</strong> {{ leave.numberOfDays }}</p>
+      <p><strong>Reason:</strong> {{ leave.reason }}</p>
+      <p>
+        <strong>Status:</strong>
+        <span [ngStyle]="{
+          'color': leave.status === 'Approved' ? '#10b981' :
+                   leave.status === 'Rejected' ? '#ef4444' : '#f59e0b'
+        }">
+          {{ leave.status }}
+        </span>
+      </p>
+      <p><strong>Applied Date:</strong> {{ leave.appliedDate | date:'shortDate' }}</p>
+
+      <div>
+        <button (click)="editLeave(leave.id)">Edit</button>
+        <button (click)="deleteLeave(leave.id)">Delete</button>
+      </div>
+    </div>
+  </div>
+</div>

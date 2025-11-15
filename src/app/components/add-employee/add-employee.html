@@ -1,0 +1,80 @@
+<form id="employee-form" class="employee-form " [formGroup]="employeeForm" (ngSubmit)="addOrUpdateEmployee()">
+<h1>{{editingId ? 'Update Employee': 'Add Employee'}}</h1>
+
+  <div>
+    <input type="text" id="firstName" formControlName="firstName" placeholder="First Name">
+    <div class="error-message" *ngIf="f['firstName'].touched && f['firstName'].invalid">
+      <div *ngIf="f['firstName'].errors?.['required']">First Name is required</div>
+    </div>
+  </div>
+
+  <div>
+    <input type="text" id="lastName" formControlName="lastName" placeholder="Last Name">
+  </div>
+
+  <div>
+    <input type="text" id="email" formControlName="email" placeholder="Email">
+    <div class="error-message" *ngIf="f['email'].touched && f['email'].invalid">
+      <div *ngIf="f['email'].errors?.['required']">Email is required</div>
+    </div>
+  </div>
+
+  <div>
+    <select id="gender" formControlName="gender">
+      <option value="" disabled>Select Gender</option>
+      <option value="male">Male</option>
+      <option value="female">Female</option>
+    </select>
+  </div>
+
+  <div>
+    <input type="text" id="phoneNumber" formControlName="phoneNumber" placeholder="Phone Number">
+    <div class="error-message" *ngIf="f['phoneNumber'].touched && f['phoneNumber'].invalid">
+      <div *ngIf="f['phoneNumber'].errors?.['required']">Phone Number is required </div>
+    </div>
+  </div>
+
+  <div>
+    <input type="text" id="address" formControlName="address" placeholder="Address">
+  </div>
+
+  <div>
+    <select id="designation" formControlName="designation">
+      <option value="" disabled>Select Designation</option>
+      <option *ngFor="let design of designations" [value]="design">{{design}}</option>
+    </select>
+  </div>
+
+<!--  <div>-->
+<!--    <input type="text" id="profilePicture" formControlName="profilePicture" placeholder="Profile Picture">-->
+<!--  </div>-->
+
+  <div>
+    <input type="date" id="dateOfJoining" formControlName="dateOfJoining" placeholder="Date Of Joining">
+    <div class="error-message" *ngIf="f['dateOfJoining'].touched && f['dateOfJoining'].invalid">
+      <div *ngIf="f['dateOfJoining'].errors?.['required']">Date Of Joining is required</div>
+    </div>
+  </div>
+
+  <div>
+    <select id="department" formControlName="department">
+      <option value="" disabled>Select Department</option>
+      <option *ngFor="let dept of departments" [value]="dept">{{dept}}</option>
+    </select>
+  </div>
+
+
+  <div>
+    <select id="role" formControlName="role">
+      <option value="" disabled>Select Role</option>
+      <option *ngFor="let role of roles" [value]="role">{{role}}</option>
+    </select>
+  </div>
+
+  <div>
+    <button type="submit">{{ editingId ? 'Update Employee' : 'Add Employee' }}</button>
+  </div>
+
+</form>
+
+
