@@ -1,0 +1,832 @@
+POST http://localhost:8080/login
+Content-Type: application/json
+Content-Length: 38
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.2.4
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+{
+  "email": "",
+  "password": ""
+
+}
+
+###
+
+POST http://localhost:8080/login
+Content-Type: application/json
+Content-Length: 39
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.2.4
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+{
+  "email": "",
+  "password": "",
+
+}
+
+###
+
+POST http://localhost:8080/register
+Content-Type: application/json
+Content-Length: 133
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.2.4
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+{
+  "userId": 0,
+  "email": "",
+  "password": "",
+  "username": "",
+  "phoneNumber": "",
+  "userRole": "",
+  "accountStatus": false
+}
+
+<> 2025-11-13T205736.200.json
+
+###
+
+POST http://localhost:8080/register
+Content-Type: application/json
+Content-Length: 133
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.2.4
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+{
+  "userId": 0,
+  "email": "",
+  "password": "",
+  "username": "",
+  "phoneNumber": "",
+  "userRole": "",
+  "accountStatus": false
+}
+
+<> 2025-11-13T202816.200.json
+
+###
+
+GET http://localhost:8080/employee/103
+Authorization: Bearer eyJhbGciOiJIUzI1NiJ9.eyJyb2xlIjoiVXNlciIsInVzZXJJZCI6MTAzLCJ1c2VybmFtZSI6IktodXNoYnUgUmFuaSIsInN1YiI6IjgzMDc3MzQwNjFrQGdtYWlsLmNvbSIsImlhdCI6MTc2MzAxMjg5OCwiZXhwIjoxNzYzMDI3Mjk4fQ.Y-gvNRgqNOwOV8AILVl4OqfkPQss9oSsoeDo9uD_ygY
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.2.4
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+<> 2025-11-13T111837.403.txt
+
+###
+
+POST http://localhost:8080/login
+Content-Type: application/json
+Content-Length: 67
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.2.4
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+{
+  "email": "8307734061k@gmail.com",
+  "password": "8721f6bc"
+
+}
+
+<> 2025-11-13T111818.200.json
+
+###
+
+GET http://localhost:8080/employee/103
+Authorization: Bearer eyJhbGciOiJIUzI1NiJ9.eyJyb2xlIjoiVXNlciIsInVzZXJJZCI6MTAzLCJ1c2VybmFtZSI6IktodXNoYnUgUmFuaSIsInN1YiI6IjgzMDc3MzQwNjFrQGdtYWlsLmNvbSIsImlhdCI6MTc2MzAxMjMyNiwiZXhwIjoxNzYzMDI2NzI2fQ.uKRCG9mMEoKCXDz5nNbZ7LPVBxZa7Hwwc-OLnX1UwZ8
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.2.4
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+<> 2025-11-13T110925.403.txt
+
+###
+
+POST http://localhost:8080/login
+Content-Type: application/json
+Content-Length: 67
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.2.4
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+{
+  "email": "8307734061k@gmail.com",
+  "password": "8721f6bc"
+
+}
+
+<> 2025-11-13T110846.200.json
+
+###
+
+GET http://localhost:8080/employee/103
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.2.4
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+<> 2025-11-13T110824.401.txt
+
+###
+
+POST http://localhost:8080/login
+Content-Type: application/json
+Content-Length: 67
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.2.4
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+{
+  "email": "8307734061k@gmail.com",
+  "password": "4d8a0a52"
+
+}
+
+<> 2025-11-12T160034.200.json
+
+###
+
+POST http://localhost:8080/login
+Content-Type: application/json
+Content-Length: 61
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.2.4
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+{
+  "email": "8307734061k@gmail.com",
+  "password": "4d"
+
+}
+
+###
+
+POST http://localhost:8080/employee
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiJ9.eyJyb2xlIjoiVXNlciIsInVzZXJJZCI6MSwidXNlcm5hbWUiOiJrIiwic3ViIjoia2FobHd0MDhAZ21haWwuY29tIiwiaWF0IjoxNzYyOTQzMTEwLCJleHAiOjE3NjI5NTc1MTB9.r29Z519-RHS9-rMP6hs_GNtAtk5Ye9CtJ_ukfc5GP58
+Content-Length: 286
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.2.4
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+{
+  "firstName": "Khushbu",
+  "lastName": "User",
+  "email": "8307734061k@gmail.com",
+  "gender": "Female",
+  "phoneNumber": "8307734061",
+  "address": "xyz",
+  "designation": "ok",
+  "profilePicture": "ok",
+  "dateOfJoining": "2025-11-12",
+  "department": "ok",
+  "role": "Developer"
+}
+
+<> 2025-11-12T155719.200.json
+
+###
+
+POST http://localhost:8080/employee
+Content-Type: application/json
+Authorization: eyJhbGciOiJIUzI1NiJ9.eyJyb2xlIjoiVXNlciIsInVzZXJJZCI6MSwidXNlcm5hbWUiOiJrIiwic3ViIjoia2FobHd0MDhAZ21haWwuY29tIiwiaWF0IjoxNzYyOTQzMTEwLCJleHAiOjE3NjI5NTc1MTB9.r29Z519-RHS9-rMP6hs_GNtAtk5Ye9CtJ_ukfc5GP58
+Content-Length: 286
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.2.4
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+{
+  "firstName": "Khushbu",
+  "lastName": "User",
+  "email": "8307734061k@gmail.com",
+  "gender": "Female",
+  "phoneNumber": "8307734061",
+  "address": "xyz",
+  "designation": "ok",
+  "profilePicture": "ok",
+  "dateOfJoining": "2025-11-12",
+  "department": "ok",
+  "role": "Developer"
+}
+
+<> 2025-11-12T155602.401.txt
+
+###
+
+POST http://localhost:8080/login
+Content-Type: application/json
+Content-Length: 65
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.2.4
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+{
+  "email": "kahlwt08@gmail.com",
+  "password": "Khushbu@1"
+
+}
+
+<> 2025-11-12T155510.200.json
+
+###
+
+POST http://localhost:8080/register
+Content-Type: application/json
+Content-Length: 159
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.2.4
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+{
+  "email": "kahlwt08@gmail.com",
+  "password": "Khushbu@1",
+  "username": "k",
+  "phoneNumber": "8307734061",
+  "userRole": "User",
+  "accountStatus": true
+}
+
+<> 2025-11-12T155450.200.json
+
+###
+
+GET http://localhost:8080/employee
+Authorization: eyJhbGciOiJIUzI1NiJ9.eyJyb2xlIjoiQWRtaW4iLCJ1c2VySWQiOjM1NSwidXNlcm5hbWUiOiJraHVzaGJ1QWRtaW4iLCJzdWIiOiJrYWhsd3QwOEBnbWFpbC5jb20iLCJpYXQiOjE3NjI5Mzc5NTcsImV4cCI6MTc2Mjk1MjM1N30.iONRuqkd1idFjWOqYig0RTaH2xKsxHgx4XBaYiOWakU
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.2.4
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+<> 2025-11-12T155421.401.txt
+
+###
+
+POST http://localhost:8080/login
+Content-Type: application/json
+Content-Length: 59
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.2.4
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+{
+  "email": "k2@gmail.com",
+  "password": "Khushbu@1"
+
+}
+
+###
+
+POST http://localhost:8080/register
+Content-Type: application/json
+Content-Length: 154
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.2.4
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+{
+  "email": "k2@gmail.com",
+  "password": "Khushbu@1",
+  "username": "k2",
+  "phoneNumber": "8307734061",
+  "userRole": "User",
+  "accountStatus": true
+}
+
+<> 2025-11-12T144915.200.json
+
+###
+
+POST http://localhost:8080/login
+Content-Type: application/json
+Content-Length: 58
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.2.4
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+{
+  "email": "k@gmail.com",
+  "password": "Khushbu@1"
+
+}
+
+###
+
+POST http://localhost:8080/login
+Content-Type: application/json
+Content-Length: 58
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.2.4
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+{
+  "email": "k@gmail.com",
+  "password": "Khushbu@1"
+
+}
+
+###
+
+POST http://localhost:8080/register
+Content-Type: application/json
+Content-Length: 152
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.2.4
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+{
+  "email": "k@gmail.com",
+  "password": "Khushbu@1",
+  "username": "k",
+  "phoneNumber": "8307734061",
+  "userRole": "User",
+  "accountStatus": true
+}
+
+<> 2025-11-12T144840.200.json
+
+###
+
+POST http://localhost:8080/register
+Content-Type: application/json
+Content-Length: 172
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.2.4
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+{
+  "email": "8307734061k@gmail.com",
+  "password": "Khushbu@1",
+  "username": "khushbuUser",
+  "phoneNumber": "8307734061",
+  "userRole": "User",
+  "accountStatus": true
+}
+
+###
+
+POST http://localhost:8080/login
+Content-Type: application/json
+Content-Length: 68
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.2.4
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+{
+  "email": "8307734061k@gmail.com",
+  "password": "Khushbu@1"
+
+}
+
+###
+
+POST http://localhost:8080/register
+Content-Type: application/json
+Content-Length: 172
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.2.4
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+{
+  "email": "8307734061k@gmail.com",
+  "password": "Khushbu@1",
+  "username": "khushbuUser",
+  "phoneNumber": "8307734061",
+  "userRole": "User",
+  "accountStatus": true
+}
+
+<> 2025-11-12T144524.200.json
+
+###
+
+POST http://localhost:8080/register
+Content-Type: application/json
+Content-Length: 174
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.2.4
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+{
+  "email": "8307734061k@gmail.com",
+  "password": "Khushbu@1",
+  "username": "khushbuAdmin",
+  "phoneNumber": "8307734061",
+  "userRole": "Admin",
+  "accountStatus": true
+}
+
+###
+
+POST http://localhost:8080/login
+Content-Type: application/json
+Content-Length: 65
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.2.4
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+{
+  "email": "kahlwt08@gmail.com",
+  "password": "Khushbu@1"
+
+}
+
+###
+
+POST http://localhost:8080/login
+Content-Type: application/json
+Content-Length: 65
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.2.4
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+{
+  "email": "kahlwt08@gmail.com",
+  "password": "Khushbu@1"
+
+}
+
+###
+
+POST http://localhost:8080/register
+Content-Type: application/json
+Content-Length: 172
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.2.4
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+{
+  "email": "kahlwt08@gmail.com",
+  "password": "Khushbu@1",
+  "username": "khushbuAdmin",
+  "phoneNumber": "8307734061",
+  "userRole": "Admin",
+  "accountStatus": false
+}
+
+###
+
+POST http://localhost:8080/register
+Content-Type: application/json
+Content-Length: 171
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.2.4
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+{
+  "email": "kahlwt08@gmail.com",
+  "password": "Khushbu@1",
+  "username": "khushbuAdmin",
+  "phoneNumber": "8307734061",
+  "userRole": "Admin",
+  "accountStatus": true
+}
+
+<> 2025-11-12T144413.200.json
+
+###
+
+POST http://localhost:8080/login
+Content-Type: application/json
+Content-Length: 65
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.2.4
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+{
+  "email": "kahlwt08@gmail.com",
+  "password": "Khushbu@1"
+
+}
+
+###
+
+POST http://localhost:8080/employee
+Content-Type: application/json
+Authorization: eyJhbGciOiJIUzI1NiJ9.eyJyb2xlIjoiQWRtaW4iLCJ1c2VySWQiOjM1NywidXNlcm5hbWUiOiJraHVzaGJ1QWRtaW4iLCJzdWIiOiJrYWhsd3QwOEBnbWFpbC5jb20iLCJpYXQiOjE3NjI5MzgzMjIsImV4cCI6MTc2Mjk1MjcyMn0.u5ct2eqDtT0-gKcQZROG1nU7vrFNFEZ2BCs3xnp3KEQ
+Content-Length: 286
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.2.4
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+{
+  "firstName": "Khushbu",
+  "lastName": "User",
+  "email": "8307734061k@gmail.com",
+  "gender": "Female",
+  "phoneNumber": "8307734061",
+  "address": "xyz",
+  "designation": "ok",
+  "profilePicture": "ok",
+  "dateOfJoining": "2025-11-12",
+  "department": "ok",
+  "role": "Developer"
+}
+
+<> 2025-11-12T143546.401.txt
+
+###
+
+POST http://localhost:8080/login
+Content-Type: application/json
+Content-Length: 65
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.2.4
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+{
+  "email": "kahlwt08@gmail.com",
+  "password": "Khushbu@1"
+
+}
+
+<> 2025-11-12T143522.200.json
+
+###
+
+POST http://localhost:8080/register
+Content-Type: application/json
+Content-Length: 171
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.2.4
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+{
+  "email": "kahlwt08@gmail.com",
+  "password": "Khushbu@1",
+  "username": "khushbuAdmin",
+  "phoneNumber": "8307734061",
+  "userRole": "Admin",
+  "accountStatus": true
+}
+
+<> 2025-11-12T143512.200.json
+
+###
+
+POST http://localhost:8080/task
+Content-Type: application/json
+Authorization: eyJhbGciOiJIUzI1NiJ9.eyJyb2xlIjoiQWRtaW4iLCJ1c2VySWQiOjM1NSwidXNlcm5hbWUiOiJraHVzaGJ1QWRtaW4iLCJzdWIiOiJrYWhsd3QwOEBnbWFpbC5jb20iLCJpYXQiOjE3NjI5Mzc5NTcsImV4cCI6MTc2Mjk1MjM1N30.iONRuqkd1idFjWOqYig0RTaH2xKsxHgx4XBaYiOWakU
+Content-Length: 198
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.2.4
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+{
+  "id": 0,
+  "taskName": "",
+  "description": "",
+  "startDate": "",
+  "dueDate": "",
+  "completedDate": "",
+  "status": "",
+  "priority": "",
+  "assignee": "",
+  "remarks": "",
+  "employee": {}
+}
+
+<> 2025-11-12T143417.401.txt
+
+###
+
+POST http://localhost:8080/email/otp
+Content-Type: application/json
+Content-Length: 24
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.2.4
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+ "8307734061k@gmail.com"
+
+<> 2025-11-12T143405.200.txt
+
+###
+
+PUT http://localhost:8080/email/verified/204
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.2.4
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+content-length: 0
+
+<> 2025-11-12T143329.500.json
+
+###
+
+GET http://localhost:8080/task
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.2.4
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+<> 2025-11-12T143318.401.txt
+
+###
+
+GET http://localhost:8080/employee
+Authorization: eyJhbGciOiJIUzI1NiJ9.eyJyb2xlIjoiQWRtaW4iLCJ1c2VySWQiOjM1NSwidXNlcm5hbWUiOiJraHVzaGJ1QWRtaW4iLCJzdWIiOiJrYWhsd3QwOEBnbWFpbC5jb20iLCJpYXQiOjE3NjI5Mzc5NTcsImV4cCI6MTc2Mjk1MjM1N30.iONRuqkd1idFjWOqYig0RTaH2xKsxHgx4XBaYiOWakU
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.2.4
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+<> 2025-11-12T143253.401.txt
+
+###
+
+GET http://localhost:8080/employee
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.2.4
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+<> 2025-11-12T143249.401.txt
+
+###
+
+GET http://localhost:8080/employee
+Authorization: eyJhbGciOiJIUzI1NiJ9.eyJyb2xlIjoiQWRtaW4iLCJ1c2VySWQiOjM1NSwidXNlcm5hbWUiOiJraHVzaGJ1QWRtaW4iLCJzdWIiOiJrYWhsd3QwOEBnbWFpbC5jb20iLCJpYXQiOjE3NjI5Mzc5NTcsImV4cCI6MTc2Mjk1MjM1N30.iONRuqkd1idFjWOqYig0RTaH2xKsxHgx4XBaYiOWakU
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.2.4
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+<> 2025-11-12T143245.401.txt
+
+###
+
+GET http://localhost:8080/employee
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.2.4
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+<> 2025-11-12T143240.401.txt
+
+###
+
+POST http://localhost:8080/employee
+Content-Type: application/json
+Authorization: eyJhbGciOiJIUzI1NiJ9.eyJyb2xlIjoiQWRtaW4iLCJ1c2VySWQiOjM1NSwidXNlcm5hbWUiOiJraHVzaGJ1QWRtaW4iLCJzdWIiOiJrYWhsd3QwOEBnbWFpbC5jb20iLCJpYXQiOjE3NjI5Mzc5NTcsImV4cCI6MTc2Mjk1MjM1N30.iONRuqkd1idFjWOqYig0RTaH2xKsxHgx4XBaYiOWakU
+Content-Length: 286
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.2.4
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+{
+  "firstName": "Khushbu",
+  "lastName": "User",
+  "email": "8307734061k@gmail.com",
+  "gender": "Female",
+  "phoneNumber": "8307734061",
+  "address": "xyz",
+  "designation": "ok",
+  "profilePicture": "ok",
+  "dateOfJoining": "2025-11-12",
+  "department": "ok",
+  "role": "Developer"
+}
+
+<> 2025-11-12T143224.401.txt
+
+###
+
+POST http://localhost:8080/employee
+Content-Type: application/json
+Authorization: eyJhbGciOiJIUzI1NiJ9.eyJyb2xlIjoiQWRtaW4iLCJ1c2VySWQiOjM1NSwidXNlcm5hbWUiOiJraHVzaGJ1QWRtaW4iLCJzdWIiOiJrYWhsd3QwOEBnbWFpbC5jb20iLCJpYXQiOjE3NjI5Mzc5NTcsImV4cCI6MTc2Mjk1MjM1N30.iONRuqkd1idFjWOqYig0RTaH2xKsxHgx4XBaYiOWakU
+Content-Length: 286
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.2.4
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+{
+  "firstName": "Khushbu",
+  "lastName": "User",
+  "email": "8307734061k@gmail.com",
+  "gender": "Female",
+  "phoneNumber": "8307734061",
+  "address": "xyz",
+  "designation": "ok",
+  "profilePicture": "ok",
+  "dateOfJoining": "2025-11-12",
+  "department": "ok",
+  "role": "Developer"
+}
+
+<> 2025-11-12T143217.401.txt
+
+###
+
+POST http://localhost:8080/login
+Content-Type: application/json
+Content-Length: 65
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.2.4
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+{
+  "email": "kahlwt08@gmail.com",
+  "password": "Khushbu@1"
+
+}
+
+<> 2025-11-12T142917.200.json
+
+###
+
+POST http://localhost:8080/login
+Content-Type: application/json
+Content-Length: 66
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.2.4
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+{
+  "email": "kahlwt08@gmail.com",
+  "password": "Khushbu@1",
+
+}
+
+###
+
+POST http://localhost:8080/employee
+Content-Type: application/json
+Content-Length: 210
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.2.4
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+{
+  "firstName": "",
+  "lastName": "",
+  "email": "",
+  "gender": "",
+  "phoneNumber": "",
+  "address": "",
+  "designation": "",
+  "profilePicture": "",
+  "dateOfJoining": "",
+  "department": "",
+  "role": ""
+}
+
+<> 2025-11-12T142827.401.txt
+
+###
+
+POST http://localhost:8080/leave
+Content-Type: application/json
+Content-Length: 180
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.2.4
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+{
+  "id": 0,
+  "leaveTitle": "",
+  "leaveType": "",
+  "startDate": "",
+  "endDate": "",
+  "reason": "",
+  "status": "",
+  "appliedDate": "",
+  "numberOfDays": 0,
+  "employee": {}
+}
+
+<> 2025-11-12T131705.401.txt
+
+###
+
+POST http://localhost:8080/email/otp
+Content-Type: application/json
+Content-Length: 24
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.2.4
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+ "8307734061k@gmail.com"
+
+<> 2025-11-11T193713.200.txt
+
+###
+
+POST http://localhost:8080/email/otp
+Content-Type: application/json
+Content-Length: 26
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.2.4
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+ "8307734061k@example.com"
+
+<> 2025-11-11T193635.200.txt
+
+###
+
+GET http://localhost:8080/email/test
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.2.4
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+<> 2025-11-11T193550.200.txt
+
+###
+

@@ -1,0 +1,354 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="5f9d9092-0d2a-435a-b04f-41e2901bb0ad" name="Changes" comment="&quot;Hr Employee Management app&quot;">
+      <change beforePath="$PROJECT_DIR$/hr-angularapp/src/app/globalUrl.ts" beforeDir="false" afterPath="$PROJECT_DIR$/hr-angularapp/src/app/globalUrl.ts" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Enum" />
+        <option value="Dockerfile" />
+        <option value="TypeScript File" />
+        <option value="Interface" />
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/hr-angularapp" />
+    <option name="ROOT_SYNC" value="DONT_SYNC" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;khushbu0810&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/khushbu0810/HR_Employee-Management.git&quot;,
+    &quot;accountId&quot;: &quot;dcc7980f-2a98-47ab-81f1-f5be33ba008f&quot;
+  }
+}</component>
+  <component name="HttpClientEndpointsTabState">
+    <option name="cachedRequestData" value="&lt;CachedHttpClientTabRequests&gt;&#10;  &lt;entry key=&quot;25ee7b98e5489170d0c5fc96b5c3361ae77a46c8&quot; value=&quot;###&amp;#10;POST http://localhost:8080/login&amp;#10;Content-Type: application/json&amp;#10;&amp;#10;{&amp;#10;  &amp;quot;email&amp;quot;: &amp;quot;&amp;quot;,&amp;#10;  &amp;quot;password&amp;quot;: &amp;quot;&amp;quot;&amp;#10;  &amp;#10;}&quot; /&gt;&#10;&lt;/CachedHttpClientTabRequests&gt;" />
+  </component>
+  <component name="HttpClientOnboardingState">{
+  &quot;isOnboardingCommentShown&quot;: true
+}</component>
+  <component name="KubernetesApiPersistence">{}</component>
+  <component name="KubernetesApiProvider">{
+  &quot;isMigrated&quot;: true
+}</component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 4
+}</component>
+  <component name="ProjectId" id="35Ed5dqyKB1sSbqpsMO5hLIRECX" />
+  <component name="ProjectLevelVcsManager">
+    <ConfirmationsSetting value="1" id="Add" />
+  </component>
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Docker.hr-db.executor": "Run",
+    "Docker.hr-springapp.executor": "Run",
+    "HTTP Request.HRemployee-endpoints | #1.executor": "Run",
+    "HTTP Request.HRemployee-endpoints_2 | #1.executor": "Run",
+    "HTTP Request.HRemployee-endpoints_3 | #1.executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultAutoModeForALLUsers.v1": "true",
+    "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
+    "dart.analysis.tool.window.visible": "false",
+    "git-widget-placeholder": "master",
+    "junie.onboarding.icon.badge.shown": "true",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "C:/projects/HRemployee",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "to.speed.mode.migration.done": "true",
+    "ts.external.directory.path": "C:\\Users\\kahlw_behzt3r\\AppData\\Roaming\\JetBrains\\IntelliJIdea2025.2\\plugins\\javascript-plugin\\jsLanguageServicesImpl\\external",
+    "vue.rearranger.settings.migration": "true"
+  },
+  "keyToStringList": {
+    "DatabaseDriversLRU": [
+      "mysql"
+    ]
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="ExtractSuperBase.RECENT_KEYS">
+      <recent name="com.example.hr_springapp.config" />
+    </key>
+  </component>
+  <component name="RunDashboard">
+    <option name="configurationStatuses">
+      <map>
+        <entry key="HttpClient.HttpRequestRunConfigurationType">
+          <value>
+            <map>
+              <entry key="HRemployee-endpoints | #1" value="STOPPED" />
+              <entry key="HRemployee-endpoints_2 | #1" value="STOPPED" />
+              <entry key="HRemployee-endpoints_3 | #1" value="STOPPED" />
+            </map>
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+  <component name="RunManager" selected="Docker.hr-springapp">
+    <configuration name="HRemployee-endpoints | #1" type="HttpClient.HttpRequestRunConfigurationType" factoryName="HTTP Request" temporary="true" nameIsGenerated="true" path="$APPLICATION_CONFIG_DIR$/scratches/HRemployee-endpoints.http" executionIdentifier="#1" runType="Run single request">
+      <method v="2" />
+    </configuration>
+    <configuration name="HRemployee-endpoints_2 | #1" type="HttpClient.HttpRequestRunConfigurationType" factoryName="HTTP Request" temporary="true" nameIsGenerated="true" path="$APPLICATION_CONFIG_DIR$/scratches/HRemployee-endpoints_2.http" executionIdentifier="#1" runType="Run single request">
+      <method v="2" />
+    </configuration>
+    <configuration name="HRemployee-endpoints_3 | #1" type="HttpClient.HttpRequestRunConfigurationType" factoryName="HTTP Request" temporary="true" nameIsGenerated="true" path="$APPLICATION_CONFIG_DIR$/scratches/HRemployee-endpoints_3.http" executionIdentifier="#1" runType="Run single request">
+      <method v="2" />
+    </configuration>
+    <configuration name="HrSpringappApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
+      <module name="hr-springapp" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.example.hr_springapp.HrSpringappApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="hr-db" type="docker-deploy" factoryName="docker-image" server-name="Docker">
+      <deployment type="docker-image">
+        <settings>
+          <option name="imageTag" value="mysql" />
+          <option name="containerName" value="hr-db" />
+          <option name="envVars">
+            <list>
+              <DockerEnvVarImpl>
+                <option name="name" value="MYSQL_DATABASE" />
+                <option name="value" value="test" />
+              </DockerEnvVarImpl>
+              <DockerEnvVarImpl>
+                <option name="name" value="MYSQL_ROOT_PASSWORD" />
+                <option name="value" value="vQL0A8LwujWPhn9b" />
+              </DockerEnvVarImpl>
+            </list>
+          </option>
+          <option name="portBindings">
+            <list>
+              <DockerPortBindingImpl>
+                <option name="containerPort" value="3306" />
+                <option name="hostPort" value="3306" />
+              </DockerPortBindingImpl>
+            </list>
+          </option>
+          <option name="commandLineOptions" value="--network internal" />
+          <option name="volumeBindings">
+            <list>
+              <DockerVolumeBindingImpl>
+                <option name="containerPath" value="/var/mysql/data" />
+                <option name="hostPath" value="$USER_HOME$/OneDrive/Desktop/volumes/hr-db" />
+              </DockerVolumeBindingImpl>
+            </list>
+          </option>
+        </settings>
+      </deployment>
+      <method v="2" />
+    </configuration>
+    <configuration name="hr-springapp" type="docker-deploy" factoryName="dockerfile" server-name="Docker">
+      <deployment type="dockerfile">
+        <settings>
+          <option name="imageTag" value="hr-springapp" />
+          <option name="containerName" value="hr-springapp" />
+          <option name="envVars">
+            <list>
+              <DockerEnvVarImpl>
+                <option name="name" value="JWT_SECRET" />
+                <option name="value" value="VQ7yTeEx=Ko4vf56i+FpkLpbvdsVgzlU1vwk9To1o+yTE/O+xCSI=coz+GuPP3ah3f6Sg4ghXQOeV61Xppqy6sktwEpA7" />
+              </DockerEnvVarImpl>
+              <DockerEnvVarImpl>
+                <option name="name" value="SENDGRID_API_KEY" />
+                <option name="value" value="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" />
+              </DockerEnvVarImpl>
+              <DockerEnvVarImpl>
+                <option name="name" value="SENDGRID_FROM_EMAIL" />
+                <option name="value" value="kahlwt08@gmail.com" />
+              </DockerEnvVarImpl>
+              <DockerEnvVarImpl>
+                <option name="name" value="SPRING_DATASOURCE_PASSWORD" />
+                <option name="value" value="vQL0A8LwujWPhn9b" />
+              </DockerEnvVarImpl>
+              <DockerEnvVarImpl>
+                <option name="name" value="SPRING_DATASOURCE_URL" />
+                <option name="value" value="jdbc:mysql://gateway01.ap-southeast-1.prod.aws.tidbcloud.com:4000/test" />
+              </DockerEnvVarImpl>
+              <DockerEnvVarImpl>
+                <option name="name" value="SPRING_DATASOURCE_USERNAME" />
+                <option name="value" value="2GDJibCFKszwyWP.root" />
+              </DockerEnvVarImpl>
+              <DockerEnvVarImpl>
+                <option name="name" value="SPRING_JPA_HIBERNATE_DDL_AUTO" />
+                <option name="value" value="update" />
+              </DockerEnvVarImpl>
+              <DockerEnvVarImpl>
+                <option name="name" value="SPRING_JPA_SHOW_SQL" />
+                <option name="value" value="true" />
+              </DockerEnvVarImpl>
+              <DockerEnvVarImpl>
+                <option name="name" value="SPRING_MAIL_HOST" />
+                <option name="value" value="smtp.gmail.com" />
+              </DockerEnvVarImpl>
+              <DockerEnvVarImpl>
+                <option name="name" value="SPRING_MAIL_PASSWORD" />
+                <option name="value" value="nsorybrkhgdwvsyh" />
+              </DockerEnvVarImpl>
+              <DockerEnvVarImpl>
+                <option name="name" value="SPRING_MAIL_PORT" />
+                <option name="value" value="587" />
+              </DockerEnvVarImpl>
+              <DockerEnvVarImpl>
+                <option name="name" value="SPRING_MAIL_PROPERTIES_MAIL_SMTP_AUTH" />
+                <option name="value" value="true" />
+              </DockerEnvVarImpl>
+              <DockerEnvVarImpl>
+                <option name="name" value="SPRING_MAIL_PROPERTIES_MAIL_SMTP_STARTTLS_ENABLE" />
+                <option name="value" value="true" />
+              </DockerEnvVarImpl>
+              <DockerEnvVarImpl>
+                <option name="name" value="SPRING_MAIL_PROPERTIES_MAIL_SMTP_STARTTLS_REQUIRED" />
+                <option name="value" value="true" />
+              </DockerEnvVarImpl>
+              <DockerEnvVarImpl>
+                <option name="name" value="SPRING_MAIL_PROTOCOL" />
+                <option name="value" value="smtp" />
+              </DockerEnvVarImpl>
+              <DockerEnvVarImpl>
+                <option name="name" value="SPRING_MAIL_USERNAME" />
+                <option name="value" value="kahlwt08@gmail.com" />
+              </DockerEnvVarImpl>
+              <DockerEnvVarImpl>
+                <option name="name" value="SPRING_SQL_INIT_MODE" />
+                <option name="value" value="always" />
+              </DockerEnvVarImpl>
+            </list>
+          </option>
+          <option name="portBindings">
+            <list>
+              <DockerPortBindingImpl>
+                <option name="containerPort" value="8080" />
+                <option name="hostPort" value="8080" />
+              </DockerPortBindingImpl>
+            </list>
+          </option>
+          <option name="commandLineOptions" value="--network internal" />
+          <option name="sourceFilePath" value="hr-springapp/Dockerfile" />
+        </settings>
+      </deployment>
+      <method v="2" />
+    </configuration>
+    <list>
+      <item itemvalue="Docker.hr-db" />
+      <item itemvalue="Docker.hr-springapp" />
+      <item itemvalue="HTTP Request.HRemployee-endpoints_3 | #1" />
+      <item itemvalue="HTTP Request.HRemployee-endpoints | #1" />
+      <item itemvalue="HTTP Request.HRemployee-endpoints_2 | #1" />
+      <item itemvalue="Spring Boot.HrSpringappApplication" />
+    </list>
+    <recent_temporary>
+      <list>
+        <item itemvalue="HTTP Request.HRemployee-endpoints | #1" />
+        <item itemvalue="HTTP Request.HRemployee-endpoints_3 | #1" />
+        <item itemvalue="HTTP Request.HRemployee-endpoints_2 | #1" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-9823dce3aa75-bf35d07a577b-intellij.indexing.shared.core-IU-252.27397.103" />
+        <option value="bundled-js-predefined-d6986cc7102b-3aa1da707db6-JavaScript-IU-252.27397.103" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="5f9d9092-0d2a-435a-b04f-41e2901bb0ad" name="Changes" comment="" />
+      <created>1762678983372</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1762678983372</updated>
+      <workItem from="1762678984801" duration="4489000" />
+      <workItem from="1762687718423" duration="906000" />
+      <workItem from="1762694246192" duration="617000" />
+      <workItem from="1762695273473" duration="29732000" />
+      <workItem from="1762834587638" duration="18367000" />
+      <workItem from="1762866984846" duration="6602000" />
+      <workItem from="1762915925167" duration="16007000" />
+      <workItem from="1762942921180" duration="7248000" />
+      <workItem from="1762956042805" duration="6013000" />
+      <workItem from="1763007689397" duration="25862000" />
+      <workItem from="1763040502196" duration="16144000" />
+      <workItem from="1763100850566" duration="2699000" />
+      <workItem from="1763176241291" duration="314000" />
+      <workItem from="1763204055097" duration="1736000" />
+      <workItem from="1763205821561" duration="2280000" />
+    </task>
+    <task id="LOCAL-00001" summary="&quot;Hr Employee Management app backend&#10;Spring boot&quot;">
+      <option name="closed" value="true" />
+      <created>1763204406170</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1763204406170</updated>
+    </task>
+    <task id="LOCAL-00002" summary="&quot;Hr Employee Management app frontend&#10;Angular&quot;">
+      <option name="closed" value="true" />
+      <created>1763204471967</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1763204471967</updated>
+    </task>
+    <task id="LOCAL-00003" summary="&quot;Hr Employee Management app frontend&#10;Angular designing&quot;">
+      <option name="closed" value="true" />
+      <created>1763204498550</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1763204498550</updated>
+    </task>
+    <task id="LOCAL-00004" summary="&quot;Hr Employee Management app&quot;">
+      <option name="closed" value="true" />
+      <created>1763204541443</created>
+      <option name="number" value="00004" />
+      <option name="presentableId" value="LOCAL-00004" />
+      <option name="project" value="LOCAL" />
+      <updated>1763204541443</updated>
+    </task>
+    <option name="localTasksCounter" value="5" />
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="&quot;Hr Employee Management app backend&#10;Spring boot&quot;" />
+    <MESSAGE value="&quot;Hr Employee Management app frontend&#10;Angular&quot;" />
+    <MESSAGE value="&quot;Hr Employee Management app frontend&#10;Angular designing&quot;" />
+    <MESSAGE value="&quot;Hr Employee Management app&quot;" />
+    <option name="LAST_COMMIT_MESSAGE" value="&quot;Hr Employee Management app&quot;" />
+  </component>
+</project>
