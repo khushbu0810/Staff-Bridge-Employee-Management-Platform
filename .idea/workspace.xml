@@ -5,7 +5,11 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="5f9d9092-0d2a-435a-b04f-41e2901bb0ad" name="Changes" comment="&quot;Hr Employee Management app&quot;">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/hr-angularapp" beforeDir="false" afterPath="$PROJECT_DIR$/hr-angularapp" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/hr-angularapp/src/app/globalUrl.ts" beforeDir="false" afterPath="$PROJECT_DIR$/hr-angularapp/src/app/globalUrl.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/hr-springapp/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/hr-springapp/.gitignore" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/hr-springapp/src/main/resources/application.properties" beforeDir="false" afterPath="$PROJECT_DIR$/hr-springapp/src/main/resources/application.properties" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -24,7 +28,7 @@
     </option>
   </component>
   <component name="Git.Settings">
-    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/hr-angularapp" />
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
     <option name="ROOT_SYNC" value="DONT_SYNC" />
   </component>
   <component name="GitHubPullRequestSearchHistory">{
@@ -33,12 +37,12 @@
     &quot;assignee&quot;: &quot;khushbu0810&quot;
   }
 }</component>
-  <component name="GithubPullRequestsUISettings">{
-  &quot;selectedUrlAndAccountId&quot;: {
-    &quot;url&quot;: &quot;https://github.com/khushbu0810/HR_Employee-Management.git&quot;,
-    &quot;accountId&quot;: &quot;dcc7980f-2a98-47ab-81f1-f5be33ba008f&quot;
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "https://github.com/khushbu0810/HR_Employee-Management",
+    "accountId": "dcc7980f-2a98-47ab-81f1-f5be33ba008f"
   }
-}</component>
+}]]></component>
   <component name="HttpClientEndpointsTabState">
     <option name="cachedRequestData" value="&lt;CachedHttpClientTabRequests&gt;&#10;  &lt;entry key=&quot;25ee7b98e5489170d0c5fc96b5c3361ae77a46c8&quot; value=&quot;###&amp;#10;POST http://localhost:8080/login&amp;#10;Content-Type: application/json&amp;#10;&amp;#10;{&amp;#10;  &amp;quot;email&amp;quot;: &amp;quot;&amp;quot;,&amp;#10;  &amp;quot;password&amp;quot;: &amp;quot;&amp;quot;&amp;#10;  &amp;#10;}&quot; /&gt;&#10;&lt;/CachedHttpClientTabRequests&gt;" />
   </component>
@@ -74,7 +78,7 @@
     "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultAutoModeForALLUsers.v1": "true",
     "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
     "dart.analysis.tool.window.visible": "false",
-    "git-widget-placeholder": "master",
+    "git-widget-placeholder": "main",
     "junie.onboarding.icon.badge.shown": "true",
     "kotlin-language-version-configured": "true",
     "last_opened_file_path": "C:/projects/HRemployee",
@@ -305,6 +309,7 @@
       <workItem from="1763176241291" duration="314000" />
       <workItem from="1763204055097" duration="1736000" />
       <workItem from="1763205821561" duration="2280000" />
+      <workItem from="1763211214978" duration="623000" />
     </task>
     <task id="LOCAL-00001" summary="&quot;Hr Employee Management app backend&#10;Spring boot&quot;">
       <option name="closed" value="true" />

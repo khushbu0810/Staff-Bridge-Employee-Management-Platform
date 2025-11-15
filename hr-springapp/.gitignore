@@ -31,3 +31,7 @@ build/
 
 ### VS Code ###
 .vscode/
+
+hr-springapp/src/main/resources
+
+src/main/resources
